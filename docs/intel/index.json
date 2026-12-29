@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2026-12-29T06:25:50.926Z",
+  "latestDate": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "schedule": "15 0 * * *",
+  "scheduleLabel": "每天 08:15（北京时间）",
+  "totalDays": 1,
+  "totalArchivedArticles": 66,
+  "latestStats": {
+    "articleCount": 66,
+    "translatedTitles": 66,
+    "translatedSummaries": 66,
+    "pendingTranslations": 0
+  },
+  "days": [
+    {
+      "date": "2026-12-29",
+      "file": "2026-12-29.json",
+      "updatedAt": "2026-12-29T06:25:50.919Z",
+      "collectedAt": "2026-12-29T06:14:37.438Z",
+      "articleCount": 66,
+      "translatedTitles": 66,
+      "translatedSummaries": 66,
+      "pendingTranslations": 0
+    }
+  ]
+}
