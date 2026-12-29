@@ -1,0 +1,19 @@
+{
+  "name": "pulse-07-us-stock-intelligence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server/index.mjs",
+    "build": "node scripts/check.mjs && node scripts/build-static.mjs",
+    "build:static": "node scripts/build-static.mjs",
+    "intel": "node scripts/collect-daily.mjs",
+    "start": "node server/index.mjs",
+    "snapshot": "node scripts/make-fallback.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.18"
+  }
+}
