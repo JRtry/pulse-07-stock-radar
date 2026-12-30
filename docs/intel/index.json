@@ -1,18 +1,28 @@
 {
-  "updatedAt": "2026-12-29T06:40:30.714Z",
-  "latestDate": "2026-12-29",
+  "updatedAt": "2026-12-30T06:30:44.589Z",
+  "latestDate": "2026-12-30",
   "timezone": "Asia/Shanghai",
   "schedule": "15 0 * * *",
   "scheduleLabel": "每天 08:15（北京时间）",
-  "totalDays": 1,
-  "totalArchivedArticles": 66,
+  "totalDays": 2,
+  "totalArchivedArticles": 69,
   "latestStats": {
-    "articleCount": 66,
-    "translatedTitles": 66,
-    "translatedSummaries": 66,
+    "articleCount": 69,
+    "translatedTitles": 69,
+    "translatedSummaries": 69,
     "pendingTranslations": 0
   },
   "days": [
+    {
+      "date": "2026-12-30",
+      "file": "2026-12-30.json",
+      "updatedAt": "2026-12-30T06:30:44.585Z",
+      "collectedAt": "2026-12-30T06:29:58.110Z",
+      "articleCount": 61,
+      "translatedTitles": 61,
+      "translatedSummaries": 61,
+      "pendingTranslations": 0
+    },
     {
       "date": "2026-12-29",
       "file": "2026-12-29.json",
