@@ -1,14 +1,42 @@
 {
-  "updatedAt": "2026-12-30T06:30:44.588Z",
-  "latestDate": "2026-12-30",
+  "updatedAt": "2026-12-31T06:25:03.742Z",
+  "latestDate": "2026-12-31",
   "scheduleLabel": "每天 08:15（北京时间）",
   "stats": {
-    "articleCount": 69,
-    "translatedTitles": 69,
-    "translatedSummaries": 69,
+    "articleCount": 70,
+    "translatedTitles": 70,
+    "translatedSummaries": 70,
     "pendingTranslations": 0
   },
   "articles": [
+    {
+      "id": "cnbc-966829-spacex",
+      "source": "CNBC",
+      "sourceType": "cnbc",
+      "title": "Stocks making the biggest moves Wednesday: SpaceX, Okta, United Airlines, Snap & more",
+      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+      "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108291977-1776276595471-gettyimages-2271501686-mms19703_qpn7cped.jpeg?v=1776276709",
+      "section": "Markets",
+      "publishedAt": "2026-12-30T12:55:24+0000",
+      "primaryAssetId": "spacex",
+      "queryAssetId": "spacex",
+      "directQueryMatch": true,
+      "queryRank": 1,
+      "assetIds": [
+        "spacex"
+      ],
+      "digest": true,
+      "sentiment": "neutral",
+      "sentimentScore": 0,
+      "sentimentReason": "未出现明确方向性关键词",
+      "sentimentHits": [],
+      "titleZh": "周三涨幅最大的股票：SpaceX、Okta、美国联合航空公司、Snap 等",
+      "summaryZh": "请关注CNBC对当天最大行情走势的报道。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:22.655Z",
+      "translationStatus": "complete"
+    },
     {
       "id": "cnbc-966743-anthropic",
       "source": "CNBC",
@@ -31,10 +59,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "在隐私强烈反对后，Anthropic 终止了桌面上的克劳德数据收集测试",
-      "summaryZh": "该公司表示，Anthropic 结束了一项 Claude Desktop 欺诈测试，该测试从符合条件的计划中不到 10% 的用户那里收集了设备数据。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:29:59.252Z",
+      "titleZh": "在隐私问题引发强烈反弹后，Anthropic终止了从台式电脑上收集Claude数据的测试",
+      "summaryZh": "Anthropic表示，该公司已结束一项Claude Desktop欺诈测试，该测试从不到10%的符合条件套餐用户处收集了设备数据。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:23.473Z",
       "translationStatus": "complete"
     },
     {
@@ -59,10 +87,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "周二涨幅最大的股票：Moderna、Alphabet、SpaceX、Fortinet 等",
-      "summaryZh": "跟随 CNBC 重点报道当天的最大动向。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:29:59.309Z",
+      "titleZh": "周二涨幅最大的股票：Moderna、Alphabet、SpaceX、Fortinet等",
+      "summaryZh": "请关注CNBC对当日最大行情走势的报道。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:24.155Z",
       "translationStatus": "complete"
     },
     {
@@ -87,10 +115,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "2026 年太空股的疯狂走势以及该行业的下一步发展",
-      "summaryZh": "CNBC 的摩根·布伦南 (Morgan Brennan) 报道了 SpaceX 历史性 IPO、卫星基础设施需求不断增长以及人工智能、国防和网络安全融合之后太空股票动荡的一年。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:00.576Z",
+      "titleZh": "2026年太空股的“过山车”行情，以及该板块的未来走向",
+      "summaryZh": "CNBC的摩根·布伦南报道了SpaceX历史性IPO之后的航天股动荡的一年、对卫星基础设施日益增长的需求以及人工智能、国防和网络安全的融合。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:25.207Z",
       "translationStatus": "complete"
     },
     {
@@ -115,10 +143,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "Nvidia 可能是一个螺旋弹簧。以下是 Mike Khouw 的交易方式",
-      "summaryZh": "Nvidia 可能是 2027 年令人惊讶的“逆向”选择",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:00.601Z",
+      "titleZh": "英伟达可能是一只蓄势待发的弹簧。以下是 Mike Khouw 的交易方式",
+      "summaryZh": "英伟达可能是 2027 年出人意料的“逆势”之选",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:25.937Z",
       "translationStatus": "complete"
     },
     {
@@ -143,10 +171,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "迈克尔·伯里 (Michael Burry) 收购博通 (Broadcom)，表示“随着英伟达 (Nvidia) 统治地位的衰落，博通 (Broadcom) 是自然的赢家”",
-      "summaryZh": "伯里认为，博通未来将实现主要销售增长，该股将受益",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:00.939Z",
+      "titleZh": "迈克尔·伯里买入博通股票，称其“随着英伟达的统治地位减弱，将成为自然而然的赢家”",
+      "summaryZh": "伯瑞认为，博通的未来将迎来显著的销售增长，其股价也将因此受益。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:26.625Z",
       "translationStatus": "complete"
     },
     {
@@ -172,10 +200,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "周四涨幅最大的股票：Generac、XPLR Infrastructure、Anthropic、SK Hynix 等：实时更新",
-      "summaryZh": "跟随 CNBC 重点报道当天的最大动向。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:01.887Z",
+      "titleZh": "周四涨幅最大的股票：Generac、XPLR Infrastructure、Anthropic、SK海力士等：实时更新",
+      "summaryZh": "请关注CNBC对当天最大行情走势的报道。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:27.276Z",
       "translationStatus": "complete"
     },
     {
@@ -203,10 +231,10 @@
         "股价走强",
         "市场情绪转弱"
       ],
-      "titleZh": "为什么标准普尔 500 指数和英伟达可能会创出新低",
-      "summaryZh": "投资者托德·戈登 (Todd Gordon) 表示，标准普尔 500 指数和 Nvidia 近期的反弹可能是短暂的，2027 年初还会进一步下跌。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:03.039Z",
+      "titleZh": "为什么标准普尔500指数和英伟达可能创下新低",
+      "summaryZh": "投资者Todd Gordon表示，标普500指数和英伟达最近的上涨可能昙花一现，2027年初将进一步下行。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:28.000Z",
       "translationStatus": "complete"
     },
     {
@@ -233,10 +261,10 @@
       "sentimentHits": [
         "股价承压"
       ],
-      "titleZh": "Altimeter 的郭士纳在股价“便宜得不容忽视”后重新买入 Nvidia 和 CoreWeave",
-      "summaryZh": "布拉德·格斯特纳 (Brad Gerstner) 在 5 月份削减了公司在人工智能领域的投资后，表示 Nvidia 和 CoreWeave 的大幅抛售使得这些股票变得便宜。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:03.397Z",
+      "titleZh": "在股价“便宜得令人无法忽视”之后，Altimeter的格斯特纳（Brad Gerstner）重新买入英伟达和CoreWeave的股票。",
+      "summaryZh": "在5月份削减了其公司对人工智能建设的敞口之后，布拉德·格斯特纳表示，英伟达和CoreWeave的股价大幅下挫，使这两只股票变得便宜。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:28.929Z",
       "translationStatus": "complete"
     },
     {
@@ -263,10 +291,10 @@
       "sentimentHits": [
         "合作/订单进展"
       ],
-      "titleZh": "DCLA 的 Sarat Sethi 谈持有 Nvidia 股票：他们仍处于最佳状态",
-      "summaryZh": "DCLA 管理合伙人 Sarat Sethi 加入“The Exchange”讨论他持有 Nvidia 股票的原因。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:04.014Z",
+      "titleZh": "DCLA的Sarat Sethi谈持有英伟达股票：他们仍处于最佳位置",
+      "summaryZh": "DCLA 管理合伙人 Sarat Sethi 加入“The Exchange”节目，讨论他为何持有英伟达股票。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:29.645Z",
       "translationStatus": "complete"
     },
     {
@@ -293,10 +321,10 @@
       "sentimentHits": [
         "市场情绪积极"
       ],
-      "titleZh": "SpaceX 刚刚通过历史性的双重捕获，向可重复使用火箭迈出了一大步。这是分析师的说法",
-      "summaryZh": "几位新分析师指出，在 SpaceX 成功捕获其一枚火箭的两部分后，华尔街对 SpaceX 持乐观态度。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:04.829Z",
+      "titleZh": "SpaceX 刚刚通过历史性的双重回收，在可重复使用火箭方面迈出了一大步。以下是分析师的看法",
+      "summaryZh": "据多份最新分析师报告称，在太空公司成功回收其一枚火箭的两个部件后，华尔街对SpaceX持乐观态度。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:30.676Z",
       "translationStatus": "complete"
     },
     {
@@ -323,10 +351,10 @@
       "sentimentHits": [
         "不确定性升温"
       ],
-      "titleZh": "投资者的人为安全担忧可能会重新浮现：伯纳姆公园的库尔卡尼",
-      "summaryZh": "CNBC 的“Squawk on the Street”团队与 Burnham Park Capital Markets 的 Rohit Kulkarni 讨论了 Anthropic 的股票表现、人工智能护栏等。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:05.990Z",
+      "titleZh": "Anthropic 的安全问题可能会再次引起投资者的关注：Burnham Park 的 Kulkarni",
+      "summaryZh": "CNBC的“Squawk on the Street”团队与Burnham Park Capital Markets的Rohit Kulkarni讨论了Anthropic的股价表现、人工智能防护措施等话题。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:31.462Z",
       "translationStatus": "complete"
     },
     {
@@ -353,10 +381,10 @@
       "sentimentHits": [
         "限制/禁令风险"
       ],
-      "titleZh": "ASML 计划游说反对针对 Nvidia 的美国 AI 芯片法案",
-      "summaryZh": "阿斯麦正在抵制美国立法，该立法可能限制其在中国销售和维修某些芯片制造机的能力。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:06.524Z",
+      "titleZh": "ASML计划游说反对针对英伟达的美国人工智能芯片法案",
+      "summaryZh": "ASML正在抵制美国可能限制其在中国销售和维修某些芯片制造设备能力的立法。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:32.194Z",
       "translationStatus": "complete"
     },
     {
@@ -381,10 +409,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "尽管人工智能的采用、收入增长放缓，但新的人择模型给华尔街留下了深刻的印象",
-      "summaryZh": "Claude Opus 5.6 和 Sonnet 5.6 每个代币的成本与其前身相同。分析师正在关注更强大的模型是否会提高付费使用量。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:07.425Z",
+      "titleZh": "尽管人工智能的采用和收入增长放缓，但新的人类公司模型仍令华尔街印象深刻",
+      "summaryZh": "Claude Opus 5.6 和 Sonnet 5.6 的每 token 成本与其前代产品相同。分析师正在关注更强大的模型是否会提升付费使用量。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:32.899Z",
       "translationStatus": "complete"
     },
     {
@@ -409,10 +437,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "中午涨幅最大的股票：Hub Group、迪士尼、Anthropic、FTAI Aviation 等",
-      "summaryZh": "跟随 CNBC 重点报道当天的最大动向。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:07.933Z",
+      "titleZh": "午间涨幅最大的股票：Hub Group、迪士尼、Anthropic、FTAI Aviation 等",
+      "summaryZh": "请关注CNBC对当天最大行情走势的报道。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:33.594Z",
       "translationStatus": "complete"
     },
     {
@@ -439,10 +467,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周三最重要的分析师电话会议：苹果、Anthropic、SpaceX、Nvidia、迪士尼、Dollar General 等",
-      "summaryZh": "以下是周三华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:08.124Z",
+      "titleZh": "以下是周三最受关注的分析师观点：苹果、Anthropic、SpaceX、英伟达、迪士尼、Dollar General等",
+      "summaryZh": "以下是周三华尔街的最大看涨观点。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:34.206Z",
       "translationStatus": "complete"
     },
     {
@@ -620,10 +648,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周二最大的分析师电话会议：Anthropic、SpaceX、Nvidia、亚马逊、Netflix、Meta、迪士尼等",
-      "summaryZh": "以下是周二华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:09.986Z",
+      "titleZh": "以下是周二最受关注的分析师观点：Anthropic、SpaceX、英伟达、亚马逊、Netflix、Meta、迪士尼等",
+      "summaryZh": "以下是周二华尔街最受关注的个股。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:34.880Z",
       "translationStatus": "complete"
     },
     {
@@ -648,10 +676,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "Needham 的 Scott Berg 表示，到 2027 年，人择可能会远远高于今天的水平",
-      "summaryZh": "Needham 高级研究分析师 Scott Berg 加入“Squawk Box”，讨论 Anthropic 加入纳斯达克 100 指数的道路、公司增长前景等。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:10.591Z",
+      "titleZh": "Needham的Scott Berg表示，到2027年，Anthropic的市值可能会远远超过今天的水平。",
+      "summaryZh": "Needham高级研究分析师Scott Berg做客“Squawk Box”节目，讨论Anthropic加入纳斯达克100指数的历程、公司增长前景等话题。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:35.736Z",
       "translationStatus": "complete"
     },
     {
@@ -679,10 +707,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周一最重要的分析师电话会议：Anthropic、Nvidia、SpaceX、Tesla、Apple、Dollar General 等",
-      "summaryZh": "以下是周一华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:11.445Z",
+      "titleZh": "以下是周一最受关注的分析师观点：Anthropic、英伟达、SpaceX、特斯拉、苹果、Dollar General 等",
+      "summaryZh": "以下是周一华尔街最受关注的个股。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:36.388Z",
       "translationStatus": "complete"
     },
     {
@@ -707,10 +735,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "周一涨幅最大的股票：Anthropic、Viking Therapeutics、X-Energy、CoreWeave 等",
-      "summaryZh": "请跟随 CNBC 重点报道当天一些最大的股票走势。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:12.351Z",
+      "titleZh": "周一涨幅最大的股票：Anthropic、Viking Therapeutics、X-Energy、CoreWeave等",
+      "summaryZh": "请关注CNBC对当天一些最大股票走势的报道。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:37.102Z",
       "translationStatus": "complete"
     },
     {
@@ -735,10 +763,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "Anthropic 阻止 Claude 被用来预训练新的人工智能模型",
-      "summaryZh": "自成立以来，Anthropic 也与人工智能安全运动密切相关。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:13.300Z",
+      "titleZh": "Anthropic 将阻止 Claude 被用于预训练新的人工智能模型",
+      "summaryZh": "自成立以来，Anthropic也与人工智能安全运动密切相关。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:37.782Z",
       "translationStatus": "complete"
     },
     {
@@ -823,10 +851,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "Melius 的 Ben Reitzes 谈美光回购：如果公司继续下去，股价将趋于平衡并升值",
-      "summaryZh": "Melius Research 技术研究主管 Ben Reitzes 加入“Squawk on the Street”节目，讨论美光科技最新的盈利报告、内存市场状况等。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:15.147Z",
+      "titleZh": "Melius的Ben Reitzes谈论美光的股票回购：如果公司继续这样做，股价将趋于平稳并上涨",
+      "summaryZh": "Melius Research技术研究主管Ben Reitzes做客“Squawk on the Street”节目，讨论美光的最新财报、内存市场状况等话题。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:38.621Z",
       "translationStatus": "complete"
     },
     {
@@ -882,10 +910,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周五最大的分析师电话会议：Anthropic、Nvidia、Tesla、Meta、SpaceX、American、Wayfair 等",
-      "summaryZh": "以下是周五华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:15.610Z",
+      "titleZh": "以下是周五分析师最受关注的观点：Anthropic、英伟达、特斯拉、Meta、SpaceX、美国航空、Wayfair等",
+      "summaryZh": "以下是周五华尔街最受关注的几大热门个股。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:39.277Z",
       "translationStatus": "complete"
     },
     {
@@ -912,10 +940,10 @@
       "sentimentHits": [
         "股价承压"
       ],
-      "titleZh": "巧克力、啤酒和汽车零部件曾经为铁锈地带的这个角落提供了燃料。美光 1000 亿美元的 AI 芯片赌注来了",
-      "summaryZh": "经过几十年的衰落之后，纽约的铁锈地带发现自己处于人工智能建设的中心。但美光能引发复兴吗？",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:16.587Z",
+      "titleZh": "巧克力、啤酒和汽车零部件曾是“锈带”这一隅的经济支柱。现在轮到美光斥资 1000 亿美元押注 AI 芯片了",
+      "summaryZh": "经过数十年的衰落，纽约的“锈带”如今成为了人工智能建设的中心。但美光能否引发复兴？",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:39.985Z",
       "translationStatus": "complete"
     },
     {
@@ -944,10 +972,10 @@
         "资本面积极",
         "市场情绪积极"
       ],
-      "titleZh": "James Cakmak 谈美光科技的最高利润率和光学股的机遇",
-      "summaryZh": "Clockwise Capital 首席信息官 James Cakmak 讨论了美光科技的峰值利润率、不断增长的内存需求、估值风险、出口管制以及光学技术和半导体领域的投资机会。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:17.776Z",
+      "titleZh": "James Cakmak谈论美光的峰值利润率和光学股的机会",
+      "summaryZh": "Clockwise Capital首席投资官James Cakmak讨论了美光的峰值利润率、不断增长的内存需求、估值风险、出口管制以及光学技术和半导体领域的投资机会。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:40.830Z",
       "translationStatus": "complete"
     },
     {
@@ -974,10 +1002,10 @@
       "sentimentHits": [
         "延迟或需求走弱"
       ],
-      "titleZh": "美光为人工智能建设提供年终保证。但怀疑依然存在",
-      "summaryZh": "美光预测本季度的同比收入将几乎增加两倍，并表示目前看不到放缓的迹象。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:18.241Z",
+      "titleZh": "美光在年底对人工智能的部署给予了信心保证，但仍存在疑虑。",
+      "summaryZh": "美光预测，本季度营收将较去年同期增长近两倍，并表示目前看不到放缓的迹象。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:41.733Z",
       "translationStatus": "complete"
     },
     {
@@ -1036,10 +1064,10 @@
         "股价承压",
         "不确定性升温"
       ],
-      "titleZh": "美光科技盈利测试推动股市上涨",
-      "summaryZh": "周四，科技股引领的美国股指大幅上涨面临着美光科技股价在盘后交易中大幅下跌的风险。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:18.826Z",
+      "titleZh": "美光财报检验科技股推动的股市反弹",
+      "summaryZh": "周四美国股市指数在科技股的带动下大幅上涨，但由于美光科技的股价在盘后交易中大幅下跌，这一涨势面临风险。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:42.614Z",
       "translationStatus": "complete"
     },
     {
@@ -1066,10 +1094,10 @@
       "sentimentHits": [
         "股价走强"
       ],
-      "titleZh": "随着对马斯克的审查加剧，共和党军事监督主席出售了 SpaceX 的全部股份",
-      "summaryZh": "在特朗普的领导下，随着国防部长皮特·赫格斯 (Pete Hegseth) 任命埃隆·马斯克 (Elon Musk) 帮助制定五角大楼的技术战略，SpaceX 的联邦合同数量激增。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:20.102Z",
+      "titleZh": "随着对马斯克的审查日益严峻，共和党军事监督委员会主席出售了其持有的所有SpaceX股份",
+      "summaryZh": "在特朗普执政期间，SpaceX的联邦合同大幅增加，因为国防部长皮特·赫格塞斯（Pete Hegseth）已委任埃隆·马斯克（Elon Musk）协助制定五角大楼的技术战略。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:43.578Z",
       "translationStatus": "complete"
     },
     {
@@ -1098,10 +1126,10 @@
         "股价走强",
         "股价承压"
       ],
-      "titleZh": "美光科技的盈利表现出色，收入增长了四倍多。库存仍下跌",
-      "summaryZh": "由于人工智能需求和内存价格上涨，美光正处于增长激增之中。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:21.245Z",
+      "titleZh": "美光公司盈利超预期，营收增长超过四倍。股价仍下跌。",
+      "summaryZh": "由于人工智能需求和内存价格上涨，美光正处于快速增长期。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:44.231Z",
       "translationStatus": "complete"
     },
     {
@@ -1127,10 +1155,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周四最重要的分析师电话：Nvidia、SpaceX、富国银行、微软、甲骨文、Cava 等",
-      "summaryZh": "以下是周四华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:22.247Z",
+      "titleZh": "以下是周四分析师最热门的观点：英伟达、SpaceX、富国银行、微软、甲骨文、Cava 等",
+      "summaryZh": "以下是周四华尔街的最大看涨观点。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:44.852Z",
       "translationStatus": "complete"
     },
     {
@@ -1158,10 +1186,10 @@
         "机构下调评级",
         "不确定性升温"
       ],
-      "titleZh": "由于机器人出租车压力拖累股价，优步终结了创纪录的连跌",
-      "summaryZh": "最近几天，一系列分析师以来自自动驾驶出租车公司 Waymo 和特斯拉的压力为由，下调了 Uber 的评级。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:22.532Z",
+      "titleZh": "Uber 创下连续亏损纪录，自动驾驶出租车带来的压力拖累股价",
+      "summaryZh": "近日，多位分析师下调了对优步的评级，理由是来自自动驾驶出租车竞争对手Waymo和特斯拉的压力。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:45.533Z",
       "translationStatus": "complete"
     },
     {
@@ -1186,10 +1214,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "瑞银青睐 SpaceX 和其他 2027 年首选公司",
-      "summaryZh": "该公司重点介绍了新年最喜欢的股票。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:23.757Z",
+      "titleZh": "瑞银看好SpaceX和2027年的这些其他热门选择",
+      "summaryZh": "该公司重点介绍了其在新的一年里最看好的股票。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:46.150Z",
       "translationStatus": "complete"
     },
     {
@@ -1216,10 +1244,10 @@
       "sentimentHits": [
         "合作/订单进展"
       ],
-      "titleZh": "苹果宣布与美光达成 85 亿美元的内存交易",
-      "summaryZh": "美光科技将在其位于弗吉尼亚州的工厂为苹果公司的蜂窝调制解调器生产专用内存。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:24.589Z",
+      "titleZh": "苹果宣布与美光达成85亿美元的内存采购协议",
+      "summaryZh": "美光将在其位于弗吉尼亚州的工厂为苹果的蜂窝调制解调器生产专用内存。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:46.876Z",
       "translationStatus": "complete"
     },
     {
@@ -1246,10 +1274,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周三最重要的分析师电话会议：Nvidia、Apple、Anthropic、SpaceX、GM、Caterpillar、P&G 等",
-      "summaryZh": "以下是周三华尔街最重要的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:24.919Z",
+      "titleZh": "以下是周三分析师最热门的观点：英伟达、苹果、Anthropic、SpaceX、通用汽车、卡特彼勒、宝洁等",
+      "summaryZh": "以下是周三华尔街的最大看点。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:47.440Z",
       "translationStatus": "complete"
     },
     {
@@ -1336,10 +1364,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周五最重要的分析师电话会议：SpaceX、特斯拉、Nvidia、Airbnb、IBM、Costco、Netflix、Uber 等",
-      "summaryZh": "以下是周五华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:26.512Z",
+      "titleZh": "以下是周五最受关注的分析师观点：SpaceX、特斯拉、英伟达、爱彼迎、IBM、开市客、Netflix、优步等",
+      "summaryZh": "以下是周五华尔街的最大看涨观点。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:48.035Z",
       "translationStatus": "complete"
     },
     {
@@ -1365,10 +1393,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "Rivian 详细介绍了新的 Anthropic Claude AI 集成和类似 Tesla 的驾驶技术",
-      "summaryZh": "在“自主与人工智能日”活动之前，这家电动汽车制造商还展示了无人驾驶乘车共享汽车的设计，预计将于 2028 年与 Uber 合作部署",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:27.974Z",
+      "titleZh": "Rivian详细介绍了与Anthropic Claude AI的新集成以及类似特斯拉的驾驶技术",
+      "summaryZh": "在“自动驾驶与人工智能日”活动之前，这家电动汽车制造商还展示了一款无人驾驶拼车车辆的设计，预计将于2028年与优步合作投入使用。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:48.841Z",
       "translationStatus": "complete"
     },
     {
@@ -1395,10 +1423,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周二最重要的分析师电话：Nvidia、SpaceX、Tesla、Apple、Amazon、Ulta 等",
-      "summaryZh": "以下是周二华尔街最重要的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:28.401Z",
+      "titleZh": "以下是周二分析师最热门的观点：英伟达、SpaceX、特斯拉、苹果、亚马逊、Ulta 等",
+      "summaryZh": "以下是周二华尔街最受关注的个股。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:49.495Z",
       "translationStatus": "complete"
     },
     {
@@ -1426,10 +1454,10 @@
       "sentimentHits": [
         "不确定性升温"
       ],
-      "titleZh": "SpaceX合并谈判陷入困境，特斯拉面临寻找新增长动力的压力",
-      "summaryZh": "由于 SpaceX 的合并至少目前还没有被考虑，特斯拉投资者需要其他理由来购买埃隆·马斯克 (Elon Musk) 的汽车制造商。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:29.189Z",
+      "titleZh": "随着SpaceX合并谈判受阻，特斯拉面临寻找新增长动力的压力",
+      "summaryZh": "至少目前来看，与SpaceX合并已不再是选项，特斯拉的投资者需要其他理由来购买埃隆·马斯克的这家汽车制造商的股票。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:50.338Z",
       "translationStatus": "complete"
     },
     {
@@ -1457,10 +1485,10 @@
       "sentimentHits": [
         "合作/订单进展"
       ],
-      "titleZh": "Lightshed 的 Walter Piecyk 表示，特斯拉的成功将取决于自动驾驶的表现",
-      "summaryZh": "在与 SpaceX 的合并暂时搁置后，特斯拉股价下跌超过 10%。 Lightshed 联合创始人兼合伙人沃尔特·皮塞克 (Walter Piecyk) 参加“Power Lunch”，讨论特斯拉与 SpaceX 合并谈判破裂等问题。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:30.290Z",
+      "titleZh": "Lightshed的Walter Piecyk表示，特斯拉的成功将取决于自动驾驶的表现。",
+      "summaryZh": "在与SpaceX的合并暂时搁置后，特斯拉股价下跌超过10%。Lightshed 联合创始人兼合伙人 Walter Piecyk 做客“Power Lunch”节目，讨论特斯拉与 SpaceX 合并谈判破裂等话题。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:51.206Z",
       "translationStatus": "complete"
     },
     {
@@ -1488,10 +1516,10 @@
       "sentimentHits": [
         "股价承压"
       ],
-      "titleZh": "SpaceX 合并谈判结束后，特斯拉股价下跌。投资者接下来可以期待什么",
-      "summaryZh": "由于预期合并，投资者普遍忽视了这家电动汽车制造商核心业务的发展。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:31.362Z",
+      "titleZh": "SpaceX 合并谈判结束，特斯拉股价大跌。投资者接下来可以期待什么",
+      "summaryZh": "投资者普遍忽视了这家电动汽车制造商核心业务的发展，因为他们预计会发生合并。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:51.845Z",
       "translationStatus": "complete"
     },
     {
@@ -1517,10 +1545,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周一最重要的分析师电话会议：Nvidia、Apple、Micron、Roblox、Amazon 等",
-      "summaryZh": "以下是周一华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:32.286Z",
+      "titleZh": "以下是周一最受关注的分析师观点：英伟达、苹果、美光、Roblox、亚马逊等",
+      "summaryZh": "以下是周一华尔街的最大看涨观点。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:52.456Z",
       "translationStatus": "complete"
     },
     {
@@ -1546,10 +1574,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "估值冲突后 SpaceX 和特斯拉终止合并谈判",
-      "summaryZh": "在特别委员会未能就包括估值在内的条款达成一致后，SpaceX 和特斯拉结束了潜在的合并谈判。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:32.874Z",
+      "titleZh": "SpaceX与特斯拉因估值分歧终止合并谈判",
+      "summaryZh": "在特别委员会未能就估值等条款达成一致后，SpaceX和特斯拉结束了潜在的合并谈判。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:53.102Z",
       "translationStatus": "complete"
     },
     {
@@ -1577,10 +1605,10 @@
         "机构上调评级",
         "机构下调评级"
       ],
-      "titleZh": "Bernstein 因预期 DRAM 芯片定价高峰而下调美光评级",
-      "summaryZh": "一份分析师报告称，美光科技 (Micron Technology) 的评级从跑赢大盘下调至大盘表现，伯恩斯坦称部分内存价格可能会走软。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:33.410Z",
+      "titleZh": "伯恩斯坦因预计DRAM芯片价格将见顶而下调美光评级",
+      "summaryZh": "据分析师报告称，伯恩斯坦将美光科技的评级从“跑赢大盘”下调至“与大盘持平”，并表示部分存储器价格可能会走软。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:53.912Z",
       "translationStatus": "complete"
     },
     {
@@ -1672,10 +1700,10 @@
         "业务扩张或突破",
         "不确定性升温"
       ],
-      "titleZh": "消息人士称，SK 海力士放弃了在纽约州北部 450 亿美元的 NAND 工厂计划：路透社",
-      "summaryZh": "这家芯片制造商一直在就建设工厂进行谈判，因为它面临着来自特朗普政府的越来越大的压力，要求其扩大美国制造业，否则将面临关税。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:33.825Z",
+      "titleZh": "据消息人士透露，SK海力士放弃了在纽约州北部投资450亿美元建设NAND闪存工厂的计划：路透社",
+      "summaryZh": "这家芯片制造商一直在就建厂事宜进行谈判，因为它面临着来自特朗普政府的日益增加的压力，要求其扩大在美国的制造业，否则将面临关税。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:54.773Z",
       "translationStatus": "complete"
     },
     {
@@ -1700,10 +1728,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "Sandisk已经跌得很惨了。这就是我押注反弹的原因",
-      "summaryZh": "Sandisk 股价已较 6 月份峰值下跌超过 70%，但势头改善的迹象表明该股可能会反弹。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:35.270Z",
+      "titleZh": "闪迪股价大幅下挫。以下是我看好其股价反弹的原因",
+      "summaryZh": "闪迪的股价较6月份的高点已下跌超过70%，但有迹象表明其势头正在好转，这表明该股可能即将反弹。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:55.719Z",
       "translationStatus": "complete"
     },
     {
@@ -1730,10 +1758,10 @@
       "sentimentHits": [
         "股价承压"
       ],
-      "titleZh": "美光科技股价下跌，其他与记忆相关的名字连续第二天下跌",
-      "summaryZh": "美国半导体股票的抛售蔓延到亚洲和欧洲市场。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:35.925Z",
+      "titleZh": "美光股价下跌，其他与内存相关的公司股价连续第二天走低",
+      "summaryZh": "美国半导体股的抛售蔓延至亚洲和欧洲市场。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:56.392Z",
       "translationStatus": "complete"
     },
     {
@@ -1759,10 +1787,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周二最重要的分析师电话会议：Nvidia、Netflix、Broadcom、SanDisk、Meta、CoreWeave 等",
-      "summaryZh": "以下是周二华尔街最重要的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:36.512Z",
+      "titleZh": "以下是周二最受关注的分析师观点：英伟达、Netflix、博通、闪迪、Meta、CoreWeave等",
+      "summaryZh": "以下是周二华尔街最受关注的个股。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:57.066Z",
       "translationStatus": "complete"
     },
     {
@@ -1790,10 +1818,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周五最重要的分析师电话会议：Nvidia、Apple、SpaceX、SanDisk、摩根大通、戴尔、Wayfair、美光等",
-      "summaryZh": "以下是周五华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:37.124Z",
+      "titleZh": "以下是周五分析师最热门的点评：英伟达、苹果、SpaceX、闪迪、摩根大通、戴尔、Wayfair、美光等",
+      "summaryZh": "以下是周五华尔街的最大看涨观点。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:57.638Z",
       "translationStatus": "complete"
     },
     {
@@ -1822,10 +1850,10 @@
         "股价走强",
         "资本面积极"
       ],
-      "titleZh": "Sandisk 今年股价上涨超过 500%。摩根大通表示未来还会有更多收益",
-      "summaryZh": "该投行将闪存名称从“中性”上调至“增持”。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:40.234Z",
+      "titleZh": "闪迪今年的股价涨幅超过500%。摩根大通表示，未来还有更多涨幅",
+      "summaryZh": "该投资银行将闪存的评级从“中性”上调至“超配”。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:58.353Z",
       "translationStatus": "complete"
     },
     {
@@ -1850,10 +1878,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "AMD和Sandisk是新周盈利势头强劲的两只大型芯片股",
-      "summaryZh": "约 130 家标准普尔 500 指数公司准备公布财报，这些股票的盈利势头引领它们进入本周",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:40.714Z",
+      "titleZh": "AMD 和闪迪是本周盈利势头强劲的两只大芯片股",
+      "summaryZh": "约130家标普500指数成分股公司即将发布财报，这些股票的盈利势头将推动它们在本周的表现。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:59.073Z",
       "translationStatus": "complete"
     },
     {
@@ -1878,10 +1906,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周三最大的分析师电话会议：CoreWeave、Sandisk、Affirm、Disney、Shopify、Nebius 等",
-      "summaryZh": "以下是周三华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:40.833Z",
+      "titleZh": "以下是周三最受关注的分析师观点：CoreWeave、闪迪、Affirm、迪士尼、Shopify、Nebius 等",
+      "summaryZh": "以下是周三华尔街的最大看涨观点。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:24:59.650Z",
       "translationStatus": "complete"
     },
     {
@@ -1908,10 +1936,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周三最大的分析师电话会议：Nvidia、SpaceX、Apple、Sandisk、Salesforce、Nike、Lockheed Martin 等",
-      "summaryZh": "以下是周三华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:41.285Z",
+      "titleZh": "以下是周三分析师最热门的观点：英伟达、SpaceX、苹果、闪迪、Salesforce、耐克、洛克希德·马丁等",
+      "summaryZh": "以下是周三华尔街最受关注的几大热门个股。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:25:00.242Z",
       "translationStatus": "complete"
     },
     {
@@ -1938,10 +1966,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周二最大的分析师电话会议：Nvidia、Netflix、Tesla、Alphabet、AMD、Sandisk、Block、Broadcom 等",
-      "summaryZh": "以下是周二华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:41.910Z",
+      "titleZh": "以下是周二分析师的最大看点：英伟达、Netflix、特斯拉、Alphabet、AMD、闪迪、Block、博通等",
+      "summaryZh": "以下是周二华尔街的最大看涨观点。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:25:00.858Z",
       "translationStatus": "complete"
     },
     {
@@ -1969,10 +1997,10 @@
       "sentimentHits": [
         "股价走强"
       ],
-      "titleZh": "美光科技在公布井喷的财报后股价飙升。花旗集团表示，这对另一家内存芯片制造商来说是个好消息",
-      "summaryZh": "据花旗银行称，Sandisk 可能会受益于内存需求的激增，这是美光周三公布的非凡业绩背后的原因。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:43.063Z",
+      "titleZh": "美光在发布亮眼的财报后股价飙升。花旗集团表示，这对另一家存储芯片制造商来说是个好消息。",
+      "summaryZh": "据花旗银行称，闪迪很可能将受益于内存需求的激增，而这正是美光周三公布的非凡业绩背后的原因。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:25:01.756Z",
       "translationStatus": "complete"
     },
     {
@@ -1998,10 +2026,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周四最重要的分析师电话会议：美光科技、苹果、英特尔、SanDisk、Netflix、高通、CoreWeave 等",
-      "summaryZh": "以下是周四华尔街最大的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:43.235Z",
+      "titleZh": "以下是周四分析师最热门的观点：美光、苹果、英特尔、闪迪、Netflix、高通、CoreWeave等",
+      "summaryZh": "以下是周四华尔街的最大看涨观点。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:25:02.345Z",
       "translationStatus": "complete"
     },
     {
@@ -2027,10 +2055,10 @@
       "sentimentScore": 0,
       "sentimentReason": "未出现明确方向性关键词",
       "sentimentHits": [],
-      "titleZh": "以下是周三最重要的分析师电话会议：苹果、微软、闪迪、联邦快递、美光、通用电气航空航天、米高梅等",
-      "summaryZh": "以下是周三华尔街最重要的呼吁。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:43.548Z",
+      "titleZh": "以下是周三最受关注的分析师观点：苹果、微软、闪迪、联邦快递、美光、通用电气航空、米高梅等",
+      "summaryZh": "以下是周三华尔街最受关注的个股。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:25:02.992Z",
       "translationStatus": "complete"
     },
     {
@@ -2058,10 +2086,10 @@
       "sentimentHits": [
         "股价承压"
       ],
-      "titleZh": "希捷首席执行官表示建设新工厂“需要太长时间”，引发内存抛售",
-      "summaryZh": "希捷首席执行官戴夫·莫斯利的言论导致美光、闪迪和西部数据的股价下跌。",
-      "translationProvider": "Google Translate",
-      "translatedAt": "2026-12-30T06:30:44.585Z",
+      "titleZh": "希捷首席执行官表示新建工厂“耗时太久”，引发内存板块抛售潮",
+      "summaryZh": "希捷首席执行官戴夫·莫斯利（Dave Mosley）的言论导致该公司股价下跌，美光、闪迪和西部数据等公司的股价也随之下跌。",
+      "translationProvider": "MyMemory",
+      "translatedAt": "2026-12-31T06:25:03.738Z",
       "translationStatus": "complete"
     }
   ]
