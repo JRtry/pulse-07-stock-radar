@@ -1,14 +1,97 @@
 {
-  "updatedAt": "2026-12-31T06:25:03.742Z",
-  "latestDate": "2026-12-31",
+  "updatedAt": "2027-01-01T06:57:15.503Z",
+  "latestDate": "2027-01-01",
   "scheduleLabel": "每天 08:15（北京时间）",
   "stats": {
-    "articleCount": 70,
+    "articleCount": 73,
     "translatedTitles": 70,
     "translatedSummaries": 70,
-    "pendingTranslations": 0
+    "pendingTranslations": 3
   },
   "articles": [
+    {
+      "id": "mw-0-5",
+      "source": "MarketWatch",
+      "sourceType": "marketwatch",
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "image": null,
+      "section": "Top Stories",
+      "publishedAt": "2026-12-31T20:35:00.000Z",
+      "primaryAssetId": "nvidia",
+      "queryAssetId": null,
+      "directQueryMatch": true,
+      "queryRank": 5,
+      "assetIds": [
+        "nvidia"
+      ],
+      "digest": false,
+      "sentiment": "bearish",
+      "sentimentScore": -0.29,
+      "sentimentReason": "不确定性升温",
+      "sentimentHits": [
+        "不确定性升温"
+      ],
+      "titleZh": "",
+      "summaryZh": "",
+      "translationProvider": null,
+      "translatedAt": null
+    },
+    {
+      "id": "cnbc-966950-nvidia",
+      "source": "CNBC",
+      "sourceType": "cnbc",
+      "title": "Nvidia is 'massively undervalued,' says Constellation's Ray Wang",
+      "summary": "R “Ray” Wang, chairman of Constellation Research, joins 'Squawk Box' to discuss technology stocks, why institutional investors are staying away from Nvidia, and more.",
+      "url": "https://www.cnbc.com/video/2026/12/31/nvidia-is-massively-undervalued-says-constellations-ray-wang.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108579550-17987254551798725452-50581469398-1080pnbcnews.jpg?v=1798725454",
+      "section": "Squawk Box U.S.",
+      "publishedAt": "2026-12-31T14:00:42+0000",
+      "primaryAssetId": "nvidia",
+      "queryAssetId": "nvidia",
+      "directQueryMatch": true,
+      "queryRank": 0,
+      "assetIds": [
+        "nvidia"
+      ],
+      "digest": false,
+      "sentiment": "neutral",
+      "sentimentScore": 0,
+      "sentimentReason": "未出现明确方向性关键词",
+      "sentimentHits": [],
+      "titleZh": "",
+      "summaryZh": "",
+      "translationProvider": null,
+      "translatedAt": null
+    },
+    {
+      "id": "cnbc-966937-anthropic",
+      "source": "CNBC",
+      "sourceType": "cnbc",
+      "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
+      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+      "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108179666-1753963608092-gettyimages-2219723511-s3___bgmp-arc_arc-feeds_generic-photos_to-arc_ryanmoderna4bi.jpeg?v=1798739306",
+      "section": "Markets",
+      "publishedAt": "2026-12-31T12:31:10+0000",
+      "primaryAssetId": "anthropic",
+      "queryAssetId": "anthropic",
+      "directQueryMatch": true,
+      "queryRank": 1,
+      "assetIds": [
+        "anthropic"
+      ],
+      "digest": true,
+      "sentiment": "neutral",
+      "sentimentScore": 0,
+      "sentimentReason": "未出现明确方向性关键词",
+      "sentimentHits": [],
+      "titleZh": "",
+      "summaryZh": "",
+      "translationProvider": null,
+      "translatedAt": null
+    },
     {
       "id": "cnbc-966829-spacex",
       "source": "CNBC",
